@@ -1,6 +1,6 @@
 Welcome to the OTF- wiki!
 
-Documentation officielle : [http://www.otf.cloud]
+Documentation officielle : [http://www.otf.cloud](http://www.otf.cloud)
 
 Si après avoir suivi le README.md vous rencontrez dès difficultés pour lancer OTF, suivez les pistes suivantes :
 
